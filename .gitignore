@@ -5,3 +5,4 @@ public/css/styles.css.map
 # OS generated files
 .DS_Store
 Thumbs.db
+data/utilizatori.txt
